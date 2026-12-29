@@ -16,89 +16,78 @@
   </style>
 </head>
 <body>
-
   <h1>Privacy Policy</h1>
-  <p class="meta">Hooked: AI Smart Bookmarks (Android app) &middot; Last updated: 28 November 2026</p>
-
-  <p>This policy explains what information the Hooked app uses, why, and what choices you have. It is written with the notice and consent requirements of India's Digital Personal Data Protection Act, 2023 in mind.</p>
-
-  <div class="box">
-    <strong>In short:</strong> Your saved links stay on your phone. AI summary is optional and off by default. We do not sell your data.
-  </div>
+  <p class="meta">Hooked: AI Smart Bookmarks (Android app) &middot; Last updated: 29 December 2026</p>
+  <p>This policy explains what information Hooked uses, why it is used, and the choices available to you. It is intended to describe the app's current behaviour clearly.</p>
+  <div class="box"><strong>In short:</strong> Your saved bookmarks and notes are stored on your device. AI summaries and ads are optional. Only Save does not request an AI summary or an ad. We do not sell your personal information.</div>
 
   <h2>1. Who we are</h2>
-  <div class="box">
-    Operated by: Hooked Support Desk, Mumbai, Maharashtra, India<br>
-    Grievance Officer: Shaikh Aakif<br>
-    Email: hooked.support@gamil.com
-  </div>
+  <div class="box">Operated by: Hooked Support Desk, Mumbai, Maharashtra, India<br>Grievance Officer: Shaikh Aakif<br>Email: hooked.support@gmail.com</div>
 
   <h2>2. Information we handle</h2>
   <table>
     <tr><th>Information</th><th>When</th><th>Where it goes</th></tr>
-    <tr><td>Saved links, titles, collections, tags and notes</td><td>When you save items in the app</td><td>Stored only on your device</td></tr>
-    <tr><td>Link, title, and any caption or transcript you paste</td><td>Only when AI summary is ON and you save a link</td><td>Sent to our server to create the summary. Our server does not store it. Sent to Google's Gemini API (see section 4)</td></tr>
-    <tr><td>Public title, creator name and captions of a YouTube video</td><td>Only for YouTube links, when AI summary is ON</td><td>Requested by our server from YouTube. Not stored</td></tr>
-    <tr><td>Summary text</td><td>After a summary is created</td><td>Stored on your device</td></tr>
-    <tr><td>Consent choices and the time you gave them</td><td>When you accept the consent form or change the AI setting</td><td>Stored on your device</td></tr>
-    <tr><td>Report or grievance: reason, subject, message, link and summary text</td><td>When you send a report or grievance</td><td>Emailed to our support team</td></tr>
-    <tr><td>IP address</td><td>Each request to our server</td><td>Kept in server memory for up to about one hour, to limit abuse. Not written to disk</td></tr>
-    <tr><td>Advertising ID and ad interaction data</td><td>When ads are shown</td><td>Handled by Google AdMob under Google's policies</td></tr>
+    <tr><td>Saved links, titles, collections, tags and personal notes</td><td>When you save or edit bookmarks</td><td>Stored locally on your device. Android app backup is disabled.</td></tr>
+    <tr><td>Link, title and any caption or transcript you provide</td><td>Only when you request an AI summary and have enabled AI summary</td><td>Sent over HTTPS to Hooked's server and then to Google's Gemini API to generate the summary.</td></tr>
+    <tr><td>Public YouTube title, creator name and transcript, when available</td><td>For YouTube links when you request an AI summary and have enabled AI summary</td><td>Requested by Hooked's server from YouTube. A transcript may not be available for every video.</td></tr>
+    <tr><td>Instagram captions</td><td>When you paste a caption for an AI summary</td><td>Hooked does not automatically extract Instagram captions. A caption you provide is sent with the summary request.</td></tr>
+    <tr><td>Generated summary text</td><td>After a summary is created</td><td>Stored on your device.</td></tr>
+    <tr><td>Consent choices and timestamps</td><td>When you accept or update AI and ad preferences</td><td>Stored on your device.</td></tr>
+    <tr><td>Report or grievance reason, subject, message, link and summary</td><td>When you submit a report or grievance</td><td>Sent by email only if the server's email service is configured and delivery succeeds.</td></tr>
+    <tr><td>IP address</td><td>When you make an API request</td><td>Used in server memory for rate limiting and abuse prevention; not written to disk by Hooked's server.</td></tr>
+    <tr><td>Advertising ID and ad interaction data</td><td>When an ad is requested or shown</td><td>Processed by Google AdMob under Google's policies.</td></tr>
   </table>
 
-  <h2>3. How we use this information</h2>
-  <p>We use it to save and organise your links, to create summaries when you turn AI summary on, to answer reports and grievances, to keep our server safe from abuse, and to show ads.</p>
+  <h2>3. How we use information</h2>
+  <p>We use this information to save and organise bookmarks, generate summaries when you enable and request AI summary, handle reports and grievances, protect the service against abuse, and display ads when you have allowed them.</p>
 
   <h2>4. AI summaries</h2>
-  <p>AI summary is optional. It is OFF unless you turn it on, either in the consent form or in Settings. When it is on, the link, title and any caption or transcript are sent to our server. The server asks Google's Gemini API to write the summary and sends the result back to your device. Our server does not save this content. On the free Gemini API tier, Google may use the content and the generated responses to provide, improve and develop its products, and human reviewers may read them. Please avoid putting sensitive personal information in captions or transcripts. Google processes the content under the Gemini API terms and Google's privacy policy.</p>
-  <p>When AI summary is off, the app creates a basic summary on your device from the title only, and labels it as basic.</p>
+  <p>AI summary is optional and off unless you enable it. When you request a summary with AI enabled, the link, title and any caption or transcript you provide are sent to Hooked's server and Google's Gemini API. For public YouTube videos, the server may request the public title, creator name and transcript from YouTube. YouTube transcript retrieval can fail or be unavailable; when no transcript or caption is available, Hooked does not ask Gemini to invent a video summary from the title alone. For Instagram, you must paste the visible caption yourself; Hooked does not automatically extract Instagram captions.</p>
+  <p>Hooked's server does not write summary content or source text to disk. The generated summary is stored locally on your device. On Google's free Gemini API tier, Google may use submitted content and generated responses to provide, improve and develop its products, and human reviewers may read them. Avoid submitting sensitive personal information. See <a href="https://ai.google.dev/gemini-api/terms">Google's Gemini API terms</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+  <p>When AI summary is off, Generate Summary &amp; Save creates a basic on-device note from the title and any caption you provide; it does not analyse the video. Only Save stores the link without requesting an AI summary or an ad.</p>
 
   <h2>5. Reports and grievances</h2>
-  <p>If you tap the report button on a summary, or send a grievance from the app, we receive the reason or subject, your message, the link and the summary text by email. We use it only to review and resolve the issue. A reported item is removed from your device after the report is sent. We acknowledge grievances within 24 hours and aim to resolve them within 72 hours.</p>
+  <p>When you submit a report or grievance, the app sends the relevant reason or subject, message, link and summary to Hooked's server. The server emails it to the support address only if email settings are configured and delivery succeeds. If sending fails, the app reports the failure and keeps the reported bookmark on your device. A reported item is hidden from your collection only after the report email has been sent successfully. We aim to acknowledge grievances within 24 hours and resolve them within 72 hours.</p>
 
   <h2>6. Ads</h2>
-  <p>Hooked may show ads through Google AdMob. AdMob can read your device's advertising ID and record ad interactions. You can reset or delete your advertising ID and limit ad personalisation in your Android settings. See <a href="https://policies.google.com/privacy">Google's privacy policy</a> for details.</p>
+  <p>Ads are optional and off unless you allow them. If enabled, Hooked may show a banner ad and may offer a rewarded video when you choose Generate Summary &amp; Save. Summary generation continues if a rewarded ad is unavailable or not completed. Only Save never requests an ad. Google AdMob may process your advertising ID and ad interaction data. You can manage advertising ID and ad-personalisation settings in Android settings. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
 
   <h2>7. Who we share information with</h2>
-  <p>We do not sell your personal information. We share it only with:</p>
+  <p>We do not sell personal information. Information is shared only as needed for the features you choose:</p>
   <ul>
-    <li>Google, through the Gemini API, to create AI summaries (only when AI summary is on);</li>
-    <li>Google, for ads (only where ads are shown);</li>
-    <li>YouTube, to read public video details for YouTube links (only when AI summary is on);</li>
-    <li>our email service provider, to deliver reports and grievances;</li>
-    <li>authorities, where the law requires it.</li>
+    <li>Google Gemini API, to generate summaries when AI summary is enabled and requested;</li>
+    <li>YouTube, to request public video details and available transcripts for YouTube links;</li>
+    <li>Google AdMob, when you enable ads and an ad is requested;</li>
+    <li>our email service provider, to deliver reports and grievances when email delivery is configured;</li>
+    <li>authorities, where disclosure is required by law.</li>
   </ul>
 
-  <h2>8. How long we keep information</h2>
-  <p>Your saved data stays on your device until you delete it. Our server does not store summaries or your content. Support emails are kept only as long as needed to resolve your request.</p>
+  <h2>8. How long information is kept</h2>
+  <p>Your bookmarks, notes, consent choices and generated summaries remain on your device until you delete them or uninstall the app. Hooked's server does not write summary content or source text to disk. Rate-limit information is kept temporarily in server memory. Support emails are retained only as needed to handle the request.</p>
 
   <h2>9. Security</h2>
-  <p>Our server uses HTTPS. API keys are kept only on our server, never inside the app. Hooked has no user accounts. Requests to our server are rate-limited to prevent misuse.</p>
+  <p>Requests to Hooked's server use HTTPS. API keys are stored on the server and are not included in the Android app. The server does not log submitted links, captions, transcripts or summary content. The app does not enable Android automatic backup for its local app data.</p>
 
   <h2>10. Your choices and rights</h2>
   <ul>
-    <li><strong>Turn AI summary on or off</strong> at any time in Settings. Turning it off stops sending data to our server.</li>
-    <li><strong>Delete your data</strong> at any time: Settings, then "Delete all saved data".</li>
-    <li><strong>Ask for access or correction</strong>, or <strong>withdraw consent</strong>, by emailing hooked.support@gamil.com.</li>
-    <li><strong>Report content or raise a grievance</strong> from the app, or by email.</li>
-    <li><strong>Complaints:</strong> if you are not satisfied with our response, you can approach the Data Protection Board of India under the Digital Personal Data Protection Act, 2023.</li>
+    <li><strong>AI summaries:</strong> Enable or disable AI summary in Settings. When disabled, the app stops sending summary content to Hooked's server.</li>
+    <li><strong>Ads:</strong> Enable or disable ads in Settings.</li>
+    <li><strong>Delete local data:</strong> Use Settings → Delete all saved data to remove bookmarks, collections, notes, PIN and consent records from the device.</li>
+    <li><strong>Access, correction or consent withdrawal:</strong> Contact hooked.support@gmail.com.</li>
+    <li><strong>Reports and grievances:</strong> Use the in-app report or grievance options, or email the support address.</li>
+    <li><strong>Complaints:</strong> You may approach the competent data protection authority under applicable law.</li>
   </ul>
 
   <h2>11. Children</h2>
-  <p>Hooked is not meant for anyone under 18. We do not knowingly collect information from children. If you believe a child has given us information, contact us and we will delete it.</p>
+  <p>Hooked is not designed for children under 18. We do not knowingly collect personal information from children. If you believe a child has provided information, contact us.</p>
 
   <h2>12. Device permissions</h2>
-  <p>Hooked does not request Contacts, Call Logs, SMS, Camera, Microphone or Location permissions. It needs internet access to create summaries and show ads.</p>
+  <p>The app requests internet access for summaries and ads. It does not request Contacts, Call Logs, SMS, Camera, Microphone or Location permissions.</p>
 
   <h2>13. Changes to this policy</h2>
-  <p>If we change this policy, we will update the date above and tell you in the app. If we add a new purpose for your data, we will ask for your consent again.</p>
+  <p>We may update this policy when the app's features or data practices change. We will update the date above and provide a new notice or request consent when required.</p>
 
   <h2>14. Contact</h2>
-  <div class="box">
-    Grievance Officer: Shaikh Aakif<br>
-    Hooked Support Desk, Mumbai, Maharashtra, India<br>
-    Email: hooked.support@gamil.com
-  </div>
-
+  <div class="box">Grievance Officer: Shaikh Aakif<br>Hooked Support Desk, Mumbai, Maharashtra, India<br>Email: hooked.support@gmail.com</div>
 </body>
 </html>
